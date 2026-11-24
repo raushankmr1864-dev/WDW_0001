@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested and Responsive Tables</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #c5d8c5;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        table {
+            border-collapse: collapse;
+            min-width: 550px;
+            margin: auto;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .nested-table {
+            width: 100%;
+            min-width: 0;
+        }
+
+        .nested-table th,
+        .nested-table td {
+            padding: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .table-container {
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 550px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Assignment 14: Nested and Responsive Tables</h2>
+
+    <p><b>Aim:</b> To place a table inside a cell and make a wide table scroll on small screens.</p>
+
+    <h3>Output</h3>
+
+    <div class="table-container">
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Lab Batches</th>
+                <th>Faculty</th>
+                <th>Room</th>
+                <th>Time</th>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+
+                <td>
+                    <!-- Nested Table -->
+                    <table class="nested-table">
+                        <tr>
+                            <th>Batch</th>
+                            <th>System</th>
+                        </tr>
+
+                        <tr>
+                            <td>A1</td>
+                            <td>PC 1-20</td>
+                        </tr>
+
+                        <tr>
+                            <td>A2</td>
+                            <td>PC 21-40</td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>Dr. Sharma</td>
+                <td>Lab 2</td>
+                <td>2-4 PM</td>
+            </tr>
+        </table>
+
+    </div>
+
+</body>
+</html>
+
