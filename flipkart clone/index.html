@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flipkart Clone - HTML & CSS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-name">Flipkart</span>
+        <span class="brand-sub">Explore <span class="plus">Plus</span></span>
+      </a>
+
+      <form class="search-box" action="#" method="get">
+        <input type="text" placeholder="Search for products, brands and more" />
+        <button type="submit" aria-label="Search">Search</button>
+      </form>
+
+      <nav class="nav-links">
+        <a href="#" class="login-btn">Login</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart (2)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Category Strip -->
+  <section class="categories">
+    <div class="container category-row">
+      <div class="category-item">
+        <div class="category-icon">📱</div>
+        <span>Mobiles</span>
+      </div>
+      <div class="category-item">
+        <div class="category-icon">💻</div>
+        <span>Electronics</span>
+      </div>
+      <div class="category-item">
+        <div class="category-icon">👕</div>
+        <span>Fashion</span>
+      </div>
+      <div class="category-item">
+        <div class="category-icon">🛋️</div>
+        <span>Home</span>
+      </div>
+      <div class="category-item">
+        <div class="category-icon">📺</div>
+        <span>Appliances</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-box">
+        <p class="hero-tag">Big Savings Offer</p>
+        <h1>Upgrade Your Everyday Tech & Style</h1>
+        <p class="hero-text">Clean layout practice built purely with semantic HTML and CSS.</p>
+        <a href="#products" class="hero-btn">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <main id="products" class="products-section">
+    <div class="container">
+      <div class="section-card">
+        <div class="section-header">
+          <h2>Top Deals</h2>
+          <a href="#" class="view-all-btn">VIEW ALL</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=400&q=80"
+              alt="Smartphone"
+            />
+            <span class="category-label">Mobiles</span>
+            <h3>Smartphone 128 GB (Blue)</h3>
+            <div class="rating-row">
+              <span class="rating-badge">4.6 ★</span>
+              <span class="review-count">(12,430)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹58,999</span>
+              <span class="mrp">₹69,900</span>
+              <span class="discount">15% off</span>
+            </div>
+            <a href="#" class="buy-btn">Add to Cart</a>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=400&q=80"
+              alt="Wireless Headphones"
+            />
+            <span class="category-label">Electronics</span>
+            <h3>Wireless Noise Cancelling Headphones</h3>
+            <div class="rating-row">
+              <span class="rating-badge">4.8 ★</span>
+              <span class="review-count">(3,210)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹26,990</span>
+              <span class="mrp">₹34,990</span>
+              <span class="discount">22% off</span>
+            </div>
+            <a href="#" class="buy-btn">Add to Cart</a>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80"
+              alt="Running Shoes"
+            />
+            <span class="category-label">Fashion</span>
+            <h3>Air Cushion Running Shoes</h3>
+            <div class="rating-row">
+              <span class="rating-badge">4.3 ★</span>
+              <span class="review-count">(8,940)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹4,299</span>
+              <span class="mrp">₹7,995</span>
+              <span class="discount">46% off</span>
+            </div>
+            <a href="#" class="buy-btn">Add to Cart</a>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80"
+              alt="Laptop"
+            />
+            <span class="category-label">Electronics</span>
+            <h3>Lightweight Laptop (8 GB / 256 GB SSD)</h3>
+            <div class="rating-row">
+              <span class="rating-badge">4.9 ★</span>
+              <span class="review-count">(1,840)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹94,990</span>
+              <span class="mrp">₹1,14,900</span>
+              <span class="discount">17% off</span>
+            </div>
+            <a href="#" class="buy-btn">Add to Cart</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
